@@ -17,7 +17,7 @@ Course project for **Vibrations (ME-312)**. We measure the first natural frequen
 
 1. Clamp the beam at one end in a bench vice and mount the phone at the free tip.
 2. Displace the tip about 5 mm, release, and record the free-decay acceleration.
-3. Remove the DC offset, apply a Hann window, and compute the FFT. The sampling rate comes from the recorded timestamps.
+3. Compute the FFT. The sampling rate comes from the recorded timestamps.
 4. Take the dominant peak as the measured natural frequency.
 5. Compare it with the theoretical value:
 
@@ -32,6 +32,7 @@ where `I = b·h³/12`, `m_b = ρ·A·L` is the overhang beam mass, and `M` is th
 ```
 .
 ├── Cantilever.ipynb      # signal processing, FFT peak extraction and plots
+├── Vibrations Data
 ├── report/
 │   └── Group_2_Vibrations_Project.pdf   # full lab report
 ├── results/              # frequency vs length / mass plots per material
@@ -51,7 +52,7 @@ pip install -r requirements.txt
 jupyter notebook Cantilever.ipynb
 ```
 
-The notebook reads the raw phyphox exports (`.xlsx`, sheet name `Raw Data`) from a folder called `Vibrations project/` next to the notebook. The raw data files are **not included** in this repository, so add your own recordings there (or change `FOLDER` at the top of the notebook).
+The notebook reads the raw phyphox exports (`.xlsx`, sheet name `Raw Data`) from a folder called `Vibrations project/` next to the notebook.
 
 ## Results
 
