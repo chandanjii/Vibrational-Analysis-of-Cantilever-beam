@@ -77,10 +77,6 @@ Frequency vs length and frequency vs added mass, from the notebook:
 - Mild steel showed non-monotonic results in places, which points to a wrong spectral peak being picked (table or clamp vibration, or rigid-body sway) rather than the true bending mode.
 - Likely error sources: finite clamp stiffness, phone axes not aligned to the beam, the phone not being a true point mass, and compliance in the tape mount.
 
-### Note on the report vs the notebook
-
-The report picks the Z-axis peak from the unfiltered FFT. The notebook picks the axis with the largest vibration and applies a 1–40 Hz band-pass filter before the FFT, so some values, especially for mild steel, differ between the two.
-
 ## Possible improvements
 
 - Repeat each configuration three times and average.
