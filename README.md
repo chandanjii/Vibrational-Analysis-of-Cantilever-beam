@@ -32,7 +32,7 @@ where `I = b·h³/12`, `m_b = ρ·A·L` is the overhang beam mass, and `M` is th
 ```
 .
 ├── Cantilever.ipynb      # signal processing, FFT peak extraction and plots
-├── Vibrations Data
+├── Vibrations Project
 ├── report/
 │   └── Group_2_Vibrations_Project.pdf   # full lab report
 ├── results/              # frequency vs length / mass plots per material
